@@ -1,0 +1,2 @@
+# HAZE-PS5-MOD-MANAGER-PUBLIC
+HAZE PS5 Mod Manager releases
