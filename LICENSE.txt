@@ -1,0 +1,57 @@
+HAZE Mod Manager - Licence
+Copyright (c) 2026 haze7714. All rights reserved.
+
+By downloading, installing or using HAZE Mod Manager ("the application") you agree to this licence.
+If you do not agree, do not use the application.
+
+1. What you may do
+   You may download the application from its official release page and use it free of charge on
+   your own computers for your own, non-commercial use.
+
+2. What you may not do
+   Except where a component is under its own licence (section 4), you may not, and may not help
+   or allow anyone else to:
+   a) copy, re-upload, mirror, repackage or distribute the application or any part of it, modified
+      or not. Share a link to the official release page instead;
+   b) modify, translate or adapt the application, or create works based on it;
+   c) decompile, disassemble or reverse engineer the application, or try to recover its source
+      code, methods or file formats, except where the law allows this regardless of this licence;
+   d) copy or reuse its code, conversion and deployment methods, user interface, artwork, or the
+      HAZE name or logo in any other software, service or project;
+   e) sell, rent, lend or sublicense the application, bundle it with anything paid, put it behind a
+      paywall, or use it to provide a paid service;
+   f) remove, hide or change any copyright, licence or attribution notice;
+   g) present the application, or work based on it, as your own.
+
+3. Ownership
+   The application, including its source code, conversion and deployment technology, design, name
+   and logo, belongs to haze7714 and is protected by copyright and other laws. This licence gives
+   you only the rights written in section 1; every other right is reserved.
+
+4. Components with their own licences
+   - The PS5 payloads in coop-plugin/, stellar-menu/ and transfer-helper/ are separate programs
+     released under the GNU General Public License version 3 or later (LICENSE-GPL-3.0.txt in each
+     folder). Their complete source code ships beside them as *-source.zip. Sections 2 and 3 do not
+     limit the rights the GPL gives you for those payloads.
+   - Other third-party components keep their own licences, listed in THIRD-PARTY-NOTICES.md and the
+     licenses/ folder.
+
+5. Problem reports
+   The application sends a problem report only when you choose Send in its report window, which
+   shows everything the report contains. Your Windows user and computer names, folder paths,
+   network addresses and passwords are removed before sending. Reports are used only to find and
+   fix problems in the application.
+
+6. Ending this licence
+   This licence ends automatically if you break it. You must then stop using the application and
+   delete every copy.
+
+7. No warranty and no liability
+   The application is provided "as is", without warranty of any kind. Use it at your own risk and
+   keep backups of your saves. To the extent the law allows, haze7714 is not liable for any loss or
+   damage arising from using or being unable to use the application.
+
+8. Not affiliated
+   HAZE Mod Manager is not affiliated with, authorised or endorsed by Sony Interactive
+   Entertainment, Capcom, Shift Up or any other game publisher. All game names and trademarks
+   belong to their owners. No games, game files or third-party mods are included.
