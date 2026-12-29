@@ -1,7 +1,14 @@
 {
   "format": 1,
-  "sequence": 1,
-  "issued": "2026-12-01T00:00:00+00:00",
-  "stellar_blade_profiles": [],
+  "sequence": 2,
+  "issued": "2026-12-29T00:00:00+00:00",
+  "stellar_blade_profiles": [
+    {
+      "title_id": "PPSA13197",
+      "version": "01.014.001",
+      "fingerprint": "760d60d0ed4f8c7e41d4d485d3c5184ead585be4b6bf98510502c750067ea84c",
+      "profile": "PS5MM-PROFILE 1\n# Made by HAZE from this console's game code; used only when the code matches code_sha256.\ntitle=PPSA13197\nversion=01.014.001\ncode_sha256=760d60d0ed4f8c7e41d4d485d3c5184ead585be4b6bf98510502c750067ea84c\ntext_bytes=0x57f4000\nextent=0x8404000\nbuild_extent=0x8404000\nobject_array=0x8252430\nname_pool=0x82343c0\ncomponent_vtable=0x765cf20\nlibrary_vtable=0x7958f80\nhud_vtable=0x76d8cb0\nreceive_draw_hud=0x34ea0\npad_return=0x3069bb\ncurrent_thread_plt=0x57e92b0\ndraw_text=0x52bd570\ndraw_rect=0x52bd150\nset_mesh=0x1773de0\nset_material=0x1764b10\nmake_path=0x94eaf0\nload_asset=0x5312e10\nthread_got=0x7f354f8\npad_got=0x7f38290\nprocess_event=0x3be8fa0\ncomponent_slot182=0x1e6150\ncomponent_slot296=0x4d664f0\nhud_process_event=0x569b0\ndraw_hud=0x46dc90\nlast_virtual=0x377fe60\nthread_initialized=0x821f212\nthread_state=0x821f212\nthread_id=0x821f214\nhud_vtable_sha256=2f8c69fb487856bde678c0e4ce9588a39abf31870a2652397d99bc53b562dab3\n"
+    }
+  ],
   "game_folder_bases": []
 }
